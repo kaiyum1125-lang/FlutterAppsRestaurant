@@ -1,0 +1,58 @@
+name: restaurant_app
+description: "A professional restaurant management app."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+  
+  # Navigation
+  go_router: ^13.2.0
+  
+  # UI
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  
+  # Forms & Validation
+  flutter_form_builder: ^9.2.1
+
+  
+  # HTTP & Storage
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.4
+  
+  # Firebase (optional – enable when needed)
+  # firebase_core: ^2.24.2
+  # firebase_auth: ^4.14.0
+  # cloud_firestore: ^4.15.0
+  # firebase_storage: ^11.5.0
+  
+  # Utilities
+  intl: ^0.18.1
+  uuid: ^4.0.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
